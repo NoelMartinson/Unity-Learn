@@ -154,6 +154,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ecc3f69be491b7043b6feb5d3e2bb838, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Rocket
+  damage: 1
   effect: {fileID: 1804206099813350, guid: 5ed0a013702bd9f42847584f2fba7b21, type: 3}
   speed: 100
 --- !u!96 &4908910294390560908
@@ -215,21 +216,21 @@ TrailRenderer:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 1
-        inSlope: -0.7106235
-        outSlope: -0.7106235
+        value: 0.5087719
+        inSlope: -0.24721171
+        outSlope: -0.24721171
         tangentMode: 0
         weightedMode: 0
         inWeight: 0.33333334
-        outWeight: 0.35000005
+        outWeight: 0.17741933
       - serializedVersion: 3
         time: 1
         value: 0
-        inSlope: -1.4890604
-        outSlope: -1.4890604
+        inSlope: -0.55704135
+        outSlope: -0.55704135
         tangentMode: 0
         weightedMode: 0
-        inWeight: 0.36333328
+        inWeight: 0.20471472
         outWeight: 0
       m_PreInfinity: 2
       m_PostInfinity: 2

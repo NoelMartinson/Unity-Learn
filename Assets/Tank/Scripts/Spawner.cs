@@ -1,11 +1,13 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class Spawner : MonoBehaviour
 {
-    [SerializeField] float time = 10.0f;
     [SerializeField] GameObject spawnObject;
+    [SerializeField] float fireRate = 1.0f;
 
+    float fireTimer = 0;
     private void Awake()
     {
     }
@@ -13,16 +15,16 @@ public class Spawner : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        fireTimer = fireRate;
     }
 
     // Update is called once per frame
     void Update()
     {
-        if (Keyboard.current.spaceKey.wasPressedThisFrame)
-        {           
-            var go = Instantiate(spawnObject, transform.position, transform.rotation);
-            Destroy(go, 10);        
+        fireTimer -= Time.deltaTime;
+        if(fireTimer <= 0)
+        {
+            
         }
     }
 }
